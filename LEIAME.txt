@@ -1,0 +1,15 @@
+Compilar:
+	make
+	
+Limpar executaveis e arquivos .o:
+	make purge
+	
+executar com entrada de arquivo:
+	./main < <arquivo>
+
+executar e digitar valores manualmente:
+	./main
+	string1
+	string2
+	string3
+	<ctrl+d quando digitar todas as strings>
